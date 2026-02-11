@@ -1,24 +1,24 @@
 ﻿//8
-void Swap(ref int a, ref int b)
-{
-    int sum=0;
-    for(int i=a; i>0; i/=10)
-    {
-        sum +=i%10;
-    }
-   Math.Pow(a,b);
-    
-}
-int a=Convert.ToInt32(Console.ReadLine());
-int b=Convert.ToInt32(Console.ReadLine());
-Console.WriteLine($"x ="  Swap(a));
-Console.WriteLine($"y ="  Swap(b));
+// void Swap(ref int a, ref int b)
+// {
+//     int sum=0;
+//     for(int i=a; i>0; i/=10)
+//     {
+//         sum +=i%10;
+//     }
+//    Math.Pow(a,b);
+//     
+// }
+// int a=Convert.ToInt32(Console.ReadLine());
+// int b=Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine($"x ="  Swap(a));
+// Console.WriteLine($"y ="  Swap(b));
 
 
 
 
 
-
+//10
 //void sad(int a, int b)
 //{
 //
