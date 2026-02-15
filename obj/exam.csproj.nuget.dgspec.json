@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Desktop\\exam\\exam\\exam.csproj": {}
+    "C:\\Users\\user\\Desktop\\C#\\exam\\exam\\exam.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Desktop\\exam\\exam\\exam.csproj": {
+    "C:\\Users\\user\\Desktop\\C#\\exam\\exam\\exam.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Desktop\\exam\\exam\\exam.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Desktop\\C#\\exam\\exam\\exam.csproj",
         "projectName": "exam",
-        "projectPath": "C:\\Users\\user\\Desktop\\exam\\exam\\exam.csproj",
+        "projectPath": "C:\\Users\\user\\Desktop\\C#\\exam\\exam\\exam.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Desktop\\exam\\exam\\obj\\",
+        "outputPath": "C:\\Users\\user\\Desktop\\C#\\exam\\exam\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config"
